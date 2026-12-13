@@ -1,0 +1,5824 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "title": "Biçer TYMM English Curriculum",
+  "source": "MEB Türkiye Yüzyılı Maarif Modeli, official individual theme pages",
+  "verified_on": "2026-12-13",
+  "scope": "Grades 5, 6, 9 (B1.1 regular), 10 (B1.2 regular)",
+  "status": "curated_partial",
+  "notes": [
+    "All 32 theme identities and links checked; subthemes paraphrased in Turkish; grammar labels are normalized source-derived summaries.",
+    "Vocabulary is a selected source-derived sample, including revision words where the source combines them; it is not an exhaustive official list. Turkish glosses are editorial.",
+    "Social language is a selected set of short chunks, not exhaustive; phonology summaries are partial; null means not extracted, not absent from MEB.",
+    "Collocations and sentences are original supplementary practice, not official MEB quotations; reading materials are not yet authored.",
+    "Do not use unreviewed items for official assessment."
+  ],
+  "categories": [
+    {
+      "id": "middle-school",
+      "grades": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "high-school",
+      "grades": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": "academic-english",
+      "grades": [],
+      "status": "separate dataset pending"
+    }
+  ],
+  "game_types": [
+    "arcade",
+    "platform",
+    "pov",
+    "reading-adventure",
+    "racing"
+  ],
+  "themes": [
+    {
+      "theme_id": "ENG.5.1",
+      "grade": 5,
+      "theme_number": 1,
+      "theme": "School Life",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/716",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Okuldaki kişiler, yerler ve kurallar",
+          "kulüpler",
+          "ülkeler",
+          "millî günler ve kutlamalar"
+        ],
+        "vocabulary": [
+          {
+            "en": "department",
+            "tr": "bölüm",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "gate",
+            "tr": "kapı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "noise",
+            "tr": "gürültü",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "uniform",
+            "tr": "üniforma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "lab",
+            "tr": "laboratuvar",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "sports field",
+            "tr": "spor sahası",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "secretary",
+            "tr": "sekreter",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "coach",
+            "tr": "antrenör",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "assistant",
+            "tr": "yardımcı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "canteen",
+            "tr": "kantin",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "library",
+            "tr": "kütüphane",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "notice board",
+            "tr": "duyuru panosu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "conference hall",
+            "tr": "konferans salonu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "drama club",
+            "tr": "tiyatro kulübü",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "chess club",
+            "tr": "satranç kulübü",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "organise",
+            "tr": "düzenlemek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "solve",
+            "tr": "çözmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "arrange",
+            "tr": "ayarlamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "fight",
+            "tr": "kavga etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Simple Present (like + -ing)",
+          "mustn't/can't (prohibition)",
+          "present be",
+          "who/what questions",
+          "articles",
+          "imperatives",
+          "personal pronouns"
+        ],
+        "background_grammar": null,
+        "social_language": null,
+        "phonology": null
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "join a chess club",
+          "wear a uniform",
+          "solve a problem"
+        ],
+        "sentences": [
+          "We like playing chess after school.",
+          "You mustn't fight in the canteen."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.5.2",
+      "grade": 5,
+      "theme_number": 2,
+      "theme": "Classroom Life",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/718",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Sınıf kuralları ve dili",
+          "dersler",
+          "ders programı",
+          "sınıf eşyaları",
+          "günler ve saatler",
+          "50–100 sayıları"
+        ],
+        "vocabulary": [
+          {
+            "en": "rubbish",
+            "tr": "çöp",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "attention",
+            "tr": "dikkat",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "careful",
+            "tr": "dikkatli",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "shout",
+            "tr": "bağırmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "borrow",
+            "tr": "ödünç almak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "lend",
+            "tr": "ödünç vermek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tidy up",
+            "tr": "toparlamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "forget",
+            "tr": "unutmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "bring",
+            "tr": "getirmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "quietly",
+            "tr": "sessizce",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "carefully",
+            "tr": "dikkatlice",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "timetable",
+            "tr": "ders programı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "weekday",
+            "tr": "hafta içi günü",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "break",
+            "tr": "teneffüs",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "noon",
+            "tr": "öğle",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "bookshelf",
+            "tr": "kitap rafı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "rubber",
+            "tr": "silgi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "dictionary",
+            "tr": "sözlük",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "pencil case",
+            "tr": "kalem kutusu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "board marker",
+            "tr": "tahta kalemi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "quarter",
+            "tr": "çeyrek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "minute",
+            "tr": "dakika",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Simple Present",
+          "there is/are",
+          "object pronouns",
+          "be for telling time",
+          "what time questions"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "Give me a hand"
+        ],
+        "phonology": "Negative statement intonation"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "raise your hand",
+          "borrow a dictionary",
+          "follow the timetable"
+        ],
+        "sentences": [
+          "There are two dictionaries on the desk.",
+          "What time does our science lesson finish?"
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.5.3",
+      "grade": 5,
+      "theme_number": 3,
+      "theme": "Personal Life",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/724",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Vücut bölümleri ve fiziksel özellikler",
+          "kıyafetler",
+          "günlük rutinler ve etkinlikler"
+        ],
+        "vocabulary": [
+          {
+            "en": "neck",
+            "tr": "boyun",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "finger",
+            "tr": "parmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "arm",
+            "tr": "kol",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "height",
+            "tr": "boy",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "curly",
+            "tr": "kıvırcık",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "wavy",
+            "tr": "dalgalı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "oval",
+            "tr": "oval",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "belt",
+            "tr": "kemer",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "trousers",
+            "tr": "pantolon",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "boots",
+            "tr": "bot",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "coat",
+            "tr": "palto",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "earrings",
+            "tr": "küpe",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "gloves",
+            "tr": "eldiven",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "jumper",
+            "tr": "kazak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "necklace",
+            "tr": "kolye",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "raincoat",
+            "tr": "yağmurluk",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "scarf",
+            "tr": "atkı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "outfit",
+            "tr": "kıyafet takımı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "try on",
+            "tr": "denemek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "wear",
+            "tr": "giymek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "comfortable",
+            "tr": "rahat",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "rarely",
+            "tr": "nadiren",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Simple Present",
+          "present simple question tags",
+          "frequency adverbs/how often",
+          "possessive adjectives"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "make fun of",
+          "sort out a problem"
+        ],
+        "phonology": "Question and question-tag intonation"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "wear a scarf",
+          "try on a jacket",
+          "read a magazine"
+        ],
+        "sentences": [
+          "My sister often wears her blue jacket.",
+          "He reads every evening, doesn't he?"
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.5.4",
+      "grade": 5,
+      "theme_number": 4,
+      "theme": "Family Life",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/729",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Aile üyelerinin rutinleri, hobileri ve etkinlikleri"
+        ],
+        "vocabulary": [
+          {
+            "en": "couple",
+            "tr": "çift",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "role",
+            "tr": "rol",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "task",
+            "tr": "görev",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "resting",
+            "tr": "dinlenme",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tidying",
+            "tr": "toparlama",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "pet care",
+            "tr": "evcil hayvan bakımı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "organisation",
+            "tr": "düzenleme",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "brush",
+            "tr": "fırçalamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "take care of",
+            "tr": "ilgilenmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "board game",
+            "tr": "kutu oyunu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "barbecue",
+            "tr": "mangal",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "bicycle",
+            "tr": "bisiklet",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "camera",
+            "tr": "fotoğraf makinesi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "guitar",
+            "tr": "gitar",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tent",
+            "tr": "çadır",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "scooter",
+            "tr": "skuter",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "camping",
+            "tr": "kamp yapma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "cycling",
+            "tr": "bisiklete binme",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "fishing",
+            "tr": "balık tutma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "relax",
+            "tr": "dinlenmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "join",
+            "tr": "katılmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Present Continuous",
+          "Present Continuous vs Simple Present",
+          "present continuous question tags"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "get on well",
+          "lend a hand"
+        ],
+        "phonology": "Letters a–e and associated sounds"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "play a board game",
+          "take care of a pet",
+          "have a picnic"
+        ],
+        "sentences": [
+          "Dad is setting up the tent now.",
+          "We usually cycle, but today we are fishing."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.5.5",
+      "grade": 5,
+      "theme_number": 5,
+      "theme": "Life in the Neighbourhood & City",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/736",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Mahalle ve şehirde eğlence ve gezilecek yerler",
+          "ev çeşitleri, mobilyalar ve mutfak araçları"
+        ],
+        "vocabulary": [
+          {
+            "en": "square",
+            "tr": "meydan",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "gym",
+            "tr": "spor salonu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "coast",
+            "tr": "kıyı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "street fair",
+            "tr": "sokak panayırı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "art gallery",
+            "tr": "sanat galerisi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "castle",
+            "tr": "kale",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tower",
+            "tr": "kule",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "mosque",
+            "tr": "cami",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "cycle",
+            "tr": "bisiklete binmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "attend",
+            "tr": "katılmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "ancient",
+            "tr": "antik",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "crowded",
+            "tr": "kalabalık",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "peaceful",
+            "tr": "huzurlu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "flat",
+            "tr": "daire",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "balcony",
+            "tr": "balkon",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "terrace",
+            "tr": "teras",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "corridor",
+            "tr": "koridor",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "lift",
+            "tr": "asansör",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "roof",
+            "tr": "çatı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "armchair",
+            "tr": "koltuk",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "cupboard",
+            "tr": "dolap",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "dishwasher",
+            "tr": "bulaşık makinesi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "shelf",
+            "tr": "raf",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "repair",
+            "tr": "tamir etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Comparatives",
+          "possessive 's",
+          "Simple Present",
+          "there is/are"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "Where is the nearest library?"
+        ],
+        "phonology": "Letters f–k and associated sounds"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "take a tour",
+          "attend an event",
+          "hire a bike"
+        ],
+        "sentences": [
+          "There is a small museum near Ece's house.",
+          "The new gym is larger than the old one."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.5.6",
+      "grade": 5,
+      "theme_number": 6,
+      "theme": "Life in the World",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/740",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Temel yiyecek türleri",
+          "restoranda sipariş",
+          "şehirdeki yemek etkinlikleri"
+        ],
+        "vocabulary": [
+          {
+            "en": "dairy",
+            "tr": "süt ürünleri",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "nuts",
+            "tr": "kuruyemiş",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "beef",
+            "tr": "sığır eti",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "beans",
+            "tr": "fasulye",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "jam",
+            "tr": "reçel",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "flour",
+            "tr": "un",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "garlic",
+            "tr": "sarımsak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "spices",
+            "tr": "baharat",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tuna",
+            "tr": "ton balığı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "boil",
+            "tr": "kaynatmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "slice",
+            "tr": "dilimlemek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "mash",
+            "tr": "ezmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "contain",
+            "tr": "içermek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "fresh",
+            "tr": "taze",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "sauce",
+            "tr": "sos",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tip",
+            "tr": "bahşiş",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "bowl",
+            "tr": "kâse",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "chef",
+            "tr": "aşçı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "dessert",
+            "tr": "tatlı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "starter",
+            "tr": "başlangıç yemeği",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "serve",
+            "tr": "servis etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "reserve",
+            "tr": "rezerve etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "recommend",
+            "tr": "önermek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Can (permission)",
+          "have/has got",
+          "countable and uncountable nouns"
+        ],
+        "background_grammar": null,
+        "social_language": null,
+        "phonology": null
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "book a table",
+          "pay in cash",
+          "slice the bread"
+        ],
+        "sentences": [
+          "Can I order a bowl of soup?",
+          "How much flour have we got?"
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.5.7",
+      "grade": 5,
+      "theme_number": 7,
+      "theme": "Life in Nature",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/747",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Hayvan türleri, yabani hayvanlar ve yaşam alanları"
+        ],
+        "vocabulary": [
+          {
+            "en": "insect",
+            "tr": "böcek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "reptile",
+            "tr": "sürüngen",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "mammal",
+            "tr": "memeli",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "furry",
+            "tr": "tüylü",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "huge",
+            "tr": "çok büyük",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tail",
+            "tr": "kuyruk",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tusk",
+            "tr": "uzun diş",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "paw",
+            "tr": "pati",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "wing",
+            "tr": "kanat",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "giraffe",
+            "tr": "zürafa",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "penguin",
+            "tr": "penguen",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "crocodile",
+            "tr": "timsah",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "gorilla",
+            "tr": "goril",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "leopard",
+            "tr": "leopar",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "whale",
+            "tr": "balina",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "eagle",
+            "tr": "kartal",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "seal",
+            "tr": "fok",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "hunt",
+            "tr": "avlanmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "survive",
+            "tr": "hayatta kalmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "climb",
+            "tr": "tırmanmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "jungle",
+            "tr": "cangıl",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "savanna",
+            "tr": "savan",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "ocean",
+            "tr": "okyanus",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Can (ability)",
+          "must (external obligation)",
+          "where questions",
+          "comparatives and superlatives"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "the lion's share",
+          "cry wolf"
+        ],
+        "phonology": "Letters q–u and associated sounds"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "climb a tree",
+          "hunt for food",
+          "live in a forest"
+        ],
+        "sentences": [
+          "An eagle can fly high above the valley.",
+          "A giraffe is taller than a zebra."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.5.8",
+      "grade": 5,
+      "theme_number": 8,
+      "theme": "Life in the Universe & Future",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/750",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Dünya",
+          "okul tatilleri, tatil yerleri ve etkinlikleri, tatil planları"
+        ],
+        "vocabulary": [
+          {
+            "en": "climate",
+            "tr": "iklim",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "continent",
+            "tr": "kıta",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "desert",
+            "tr": "çöl",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "valley",
+            "tr": "vadi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "lake",
+            "tr": "göl",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "temperature",
+            "tr": "sıcaklık",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "sand dune",
+            "tr": "kum tepesi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "coral reef",
+            "tr": "mercan resifi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "canyon",
+            "tr": "kanyon",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "island",
+            "tr": "ada",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "rise",
+            "tr": "yükselmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tourism",
+            "tr": "turizm",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "pack",
+            "tr": "valiz hazırlamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "explore",
+            "tr": "keşfetmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "historical",
+            "tr": "tarihî",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "journey",
+            "tr": "yolculuk",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "sightseeing",
+            "tr": "gezilecek yerleri görme",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "amusement park",
+            "tr": "lunapark",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "destination",
+            "tr": "varış yeri",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "sandcastle",
+            "tr": "kumdan kale",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "seashell",
+            "tr": "deniz kabuğu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "book",
+            "tr": "rezerve etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Be going to (plans)"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "take a stroll",
+          "take a breather"
+        ],
+        "phonology": "Letters v–z and associated sounds"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "pack a bag",
+          "visit a museum",
+          "book a holiday"
+        ],
+        "sentences": [
+          "We are going to visit an island this summer.",
+          "I am going to explore the canyon."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.6.1",
+      "grade": 6,
+      "theme_number": 1,
+      "theme": "School Life",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/752",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Okuldaki roller ve sorumluluklar",
+          "okul rutinleri",
+          "millî günler ve kutlamalar"
+        ],
+        "vocabulary": [
+          {
+            "en": "permission",
+            "tr": "izin",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "leader",
+            "tr": "lider",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "manner",
+            "tr": "davranış biçimi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "guide",
+            "tr": "rehber",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "celebration",
+            "tr": "kutlama",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "interview",
+            "tr": "röportaj",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "assembly",
+            "tr": "okul toplantısı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "speech",
+            "tr": "konuşma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "support",
+            "tr": "desteklemek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "lead",
+            "tr": "liderlik etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "volunteer",
+            "tr": "gönüllü olmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "helpful",
+            "tr": "yardımsever",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "keen",
+            "tr": "hevesli",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "willingly",
+            "tr": "isteyerek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "instruction",
+            "tr": "yönerge",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "term",
+            "tr": "dönem",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "national anthem",
+            "tr": "millî marş",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "parade",
+            "tr": "geçit töreni",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "flag",
+            "tr": "bayrak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "greet",
+            "tr": "selamlamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "pass",
+            "tr": "geçmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "fail",
+            "tr": "başarısız olmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "regularly",
+            "tr": "düzenli olarak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Simple Present",
+          "frequency adverbs",
+          "object pronouns"
+        ],
+        "background_grammar": [
+          "articles",
+          "imperatives",
+          "personal pronouns",
+          "there is/are",
+          "who/when/what/where questions"
+        ],
+        "social_language": [
+          "team player",
+          "make the grade"
+        ],
+        "phonology": "Positive statement intonation"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "give a speech",
+          "follow instructions",
+          "support the team"
+        ],
+        "sentences": [
+          "Our leader always helps us.",
+          "We often greet our teachers in the morning."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.6.2",
+      "grade": 6,
+      "theme_number": 2,
+      "theme": "Classroom Life",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/753",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Günlük ve çalışma rutinleri",
+          "sınıf içi öğrenme etkinlikleri",
+          "100–500 sayıları ve 1–50 sıra sayıları"
+        ],
+        "vocabulary": [
+          {
+            "en": "habit",
+            "tr": "alışkanlık",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "research",
+            "tr": "araştırma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "search",
+            "tr": "aramak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "focus",
+            "tr": "odaklanmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "review",
+            "tr": "gözden geçirmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "recycle",
+            "tr": "yeniden kullanmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "repeat",
+            "tr": "tekrarlamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "revise",
+            "tr": "tekrar etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "remember",
+            "tr": "hatırlamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "practise",
+            "tr": "alıştırma yapmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "share",
+            "tr": "paylaşmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "diary",
+            "tr": "günlük",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "level",
+            "tr": "seviye",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "method",
+            "tr": "yöntem",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "task",
+            "tr": "görev",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "exercise",
+            "tr": "alıştırma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "peer",
+            "tr": "akran",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "pair",
+            "tr": "çift",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "mark",
+            "tr": "notlandırmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "count",
+            "tr": "saymak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "creative",
+            "tr": "yaratıcı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "effective",
+            "tr": "etkili",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Present Continuous",
+          "Present Continuous vs Simple Present",
+          "question tags in both",
+          "possessive adjectives",
+          "adverb placement",
+          "how often"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "get full marks"
+        ],
+        "phonology": "Negative statement intonation"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "work in pairs",
+          "read aloud",
+          "review your notes"
+        ],
+        "sentences": [
+          "We usually work in pairs, but today we are working alone.",
+          "How often do you revise your notes?"
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.6.3",
+      "grade": 6,
+      "theme_number": 3,
+      "theme": "Personal Life",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/757",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Vücut bölümleri, fiziksel görünüş ve kıyafetler",
+          "kişilik ve karakter"
+        ],
+        "vocabulary": [
+          {
+            "en": "image",
+            "tr": "görüntü",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "ankle",
+            "tr": "ayak bileği",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "skin",
+            "tr": "cilt",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "swimsuit",
+            "tr": "mayo",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tights",
+            "tr": "külotlu çorap",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "trainers",
+            "tr": "spor ayakkabı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "pocket",
+            "tr": "cep",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "jewellery",
+            "tr": "mücevher",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "wallet",
+            "tr": "cüzdan",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "bracelet",
+            "tr": "bileklik",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "purse",
+            "tr": "küçük çanta",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "chain",
+            "tr": "zincir",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "knee",
+            "tr": "diz",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "seem",
+            "tr": "görünmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "attractive",
+            "tr": "çekici",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "character",
+            "tr": "karakter",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "clever",
+            "tr": "zeki",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "rude",
+            "tr": "kaba",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "patient",
+            "tr": "sabırlı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "independent",
+            "tr": "bağımsız",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "organised",
+            "tr": "düzenli",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "focused",
+            "tr": "odaklanmış",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Have/has got",
+          "whose",
+          "comparatives and superlatives"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "full of beans",
+          "keep your cool"
+        ],
+        "phonology": "Question and question-tag intonation"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "wear a bracelet",
+          "carry a wallet",
+          "be more patient"
+        ],
+        "sentences": [
+          "Whose bracelet is this?",
+          "Mert is more organised than his brother."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.6.4",
+      "grade": 6,
+      "theme_number": 4,
+      "theme": "Family Life",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/759",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Aile üyelerinin meslekleri, iş yerleri ve iş rutinleri",
+          "ev türleri"
+        ],
+        "vocabulary": [
+          {
+            "en": "author",
+            "tr": "yazar",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "boss",
+            "tr": "patron",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "dentist",
+            "tr": "diş hekimi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "designer",
+            "tr": "tasarımcı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "detective",
+            "tr": "dedektif",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "employee",
+            "tr": "çalışan",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "employer",
+            "tr": "işveren",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "journalist",
+            "tr": "gazeteci",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "lawyer",
+            "tr": "avukat",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "manager",
+            "tr": "yönetici",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "pilot",
+            "tr": "pilot",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "reporter",
+            "tr": "muhabir",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "engineer",
+            "tr": "mühendis",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "factory",
+            "tr": "fabrika",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "company",
+            "tr": "şirket",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "construction",
+            "tr": "inşaat",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "employ",
+            "tr": "istihdam etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "earn",
+            "tr": "kazanmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "blanket",
+            "tr": "battaniye",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "drawer",
+            "tr": "çekmece",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "entrance",
+            "tr": "giriş",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "heating",
+            "tr": "ısıtma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "sink",
+            "tr": "lavabo",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "towel",
+            "tr": "havlu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Present Continuous (future arrangements)",
+          "Simple Present (future schedules)",
+          "when/while",
+          "which questions",
+          "reflexive pronouns"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "make yourself at home"
+        ],
+        "phonology": "Letters a–e and associated sounds"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "earn money",
+          "work in a factory",
+          "move to an apartment"
+        ],
+        "sentences": [
+          "My aunt is starting a new job next Monday.",
+          "The reporter is introducing herself."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.6.5",
+      "grade": 6,
+      "theme_number": 5,
+      "theme": "Life in the Neighbourhood & City",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/762",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Mahalle ve şehirde spor, müzik ve sanat etkinlikleri",
+          "ulaşım"
+        ],
+        "vocabulary": [
+          {
+            "en": "audience",
+            "tr": "seyirci",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "musician",
+            "tr": "müzisyen",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "platform",
+            "tr": "peron",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "wedding",
+            "tr": "düğün",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "jazz",
+            "tr": "caz",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "perform",
+            "tr": "performans sergilemek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "raise money",
+            "tr": "para toplamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "skate",
+            "tr": "paten kaymak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "local",
+            "tr": "yerel",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "parking",
+            "tr": "park etme",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "direction",
+            "tr": "yön",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "vehicle",
+            "tr": "araç",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "railway",
+            "tr": "demir yolu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "underground",
+            "tr": "metro",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "van",
+            "tr": "kamyonet",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "lorry",
+            "tr": "kamyon",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "motorcycle",
+            "tr": "motosiklet",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "petrol",
+            "tr": "benzin",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "overpass",
+            "tr": "üst geçit",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "underpass",
+            "tr": "alt geçit",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tram",
+            "tr": "tramvay",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "catch",
+            "tr": "yakalamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "public transport",
+            "tr": "toplu taşıma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Past Simple (was/were)",
+          "why/when questions",
+          "gerunds/infinitives",
+          "past be question tags",
+          "prepositions of place/time/transport"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "talk of the town",
+          "get a lift"
+        ],
+        "phonology": "Letters f–k and associated sounds"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "catch a tram",
+          "raise money",
+          "listen to jazz"
+        ],
+        "sentences": [
+          "The concert was crowded, wasn't it?",
+          "We planned to take the tram."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.6.6",
+      "grade": 6,
+      "theme_number": 6,
+      "theme": "Life in the World & Culture",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/767",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Ülkeler, milliyetler ve diller",
+          "dünya mutfakları ve yemek etkinlikleri"
+        ],
+        "vocabulary": [
+          {
+            "en": "nation",
+            "tr": "ulus",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "capital",
+            "tr": "başkent",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "government",
+            "tr": "hükûmet",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tradition",
+            "tr": "gelenek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "heritage",
+            "tr": "miras",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "official",
+            "tr": "resmî",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "foreign",
+            "tr": "yabancı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "historic",
+            "tr": "tarihî",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "cuisine",
+            "tr": "mutfak kültürü",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "ingredient",
+            "tr": "malzeme",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "appetiser",
+            "tr": "başlangıç yemeği",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "main course",
+            "tr": "ana yemek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "dumplings",
+            "tr": "mantı benzeri hamur yemeği",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "competition",
+            "tr": "yarışma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "heat",
+            "tr": "ısıtmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "sour",
+            "tr": "ekşi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "bitter",
+            "tr": "acımsı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "crunchy",
+            "tr": "gevrek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "spicy",
+            "tr": "baharatlı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "crispy",
+            "tr": "çıtır",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "flavourful",
+            "tr": "lezzetli",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "street food",
+            "tr": "sokak yemeği",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "food stall",
+            "tr": "yemek tezgâhı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Simple Past",
+          "regular-verb past question tags"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "culture shock"
+        ],
+        "phonology": "Letters l–p and associated sounds"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "visit a capital",
+          "try local cuisine",
+          "enjoy a meal"
+        ],
+        "sentences": [
+          "We visited a food market in Greece.",
+          "They tasted a spicy dish, didn't they?"
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.6.7",
+      "grade": 6,
+      "theme_number": 7,
+      "theme": "Life in Nature & Global Problems",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/775",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Doğa etkinlikleri",
+          "çevre sorunları ve çözümleri"
+        ],
+        "vocabulary": [
+          {
+            "en": "adventure",
+            "tr": "macera",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "sailing",
+            "tr": "yelkencilik",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "snowboarding",
+            "tr": "snowboard yapma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "hiking",
+            "tr": "doğa yürüyüşü",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "rafting",
+            "tr": "rafting",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "climbing",
+            "tr": "tırmanış",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "camp",
+            "tr": "kamp yapmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "plant",
+            "tr": "dikmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "danger",
+            "tr": "tehlike",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "effect",
+            "tr": "etki",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "energy",
+            "tr": "enerji",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "heat",
+            "tr": "ısı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "pollution",
+            "tr": "kirlilik",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "rubbish",
+            "tr": "çöp",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "smoke",
+            "tr": "duman",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "destroy",
+            "tr": "yok etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "increase",
+            "tr": "artırmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "prevent",
+            "tr": "önlemek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "protect",
+            "tr": "korumak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "recycle",
+            "tr": "geri dönüştürmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "reduce",
+            "tr": "azaltmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "remove",
+            "tr": "kaldırmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "replace",
+            "tr": "yerine koymak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "reusable",
+            "tr": "yeniden kullanılabilir",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Simple Past",
+          "irregular-verb past question tags",
+          "must/have to (obligation)"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "green fingers"
+        ],
+        "phonology": "Letters q–u and associated sounds"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "recycle plastic",
+          "save energy",
+          "go hiking"
+        ],
+        "sentences": [
+          "We went hiking last Sunday, didn't we?",
+          "We must reduce rubbish in the park."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.6.8",
+      "grade": 6,
+      "theme_number": 8,
+      "theme": "Life in the Universe & Future",
+      "cefr": null,
+      "category": "middle-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/777",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Gezegenler ve Dünya",
+          "aşırı hava olayları",
+          "gelecekte Dünya'da yaşam"
+        ],
+        "vocabulary": [
+          {
+            "en": "Moon",
+            "tr": "Ay",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "Sun",
+            "tr": "Güneş",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "Mercury",
+            "tr": "Merkür",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "Venus",
+            "tr": "Venüs",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "Mars",
+            "tr": "Mars",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "Jupiter",
+            "tr": "Jüpiter",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "Saturn",
+            "tr": "Satürn",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "atmosphere",
+            "tr": "atmosfer",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "orbit",
+            "tr": "yörünge",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "storm",
+            "tr": "fırtına",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "lightning",
+            "tr": "şimşek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "flood",
+            "tr": "sel",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tornado",
+            "tr": "hortum",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "blizzard",
+            "tr": "tipi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "hurricane",
+            "tr": "kasırga",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "freezing",
+            "tr": "dondurucu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "expert",
+            "tr": "uzman",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "knowledge",
+            "tr": "bilgi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "population",
+            "tr": "nüfus",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "possibility",
+            "tr": "olasılık",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "source",
+            "tr": "kaynak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "development",
+            "tr": "gelişim",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "invent",
+            "tr": "icat etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "predict",
+            "tr": "tahmin etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "run out",
+            "tr": "tükenmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Be going to",
+          "will (prediction)",
+          "future question tags"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "a bright future"
+        ],
+        "phonology": "Letters v–z and associated sounds"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "predict the weather",
+          "invent a machine",
+          "run out of water"
+        ],
+        "sentences": [
+          "Scientists are going to study Mars.",
+          "Technology will change our lives, won't it?"
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.9.1",
+      "grade": 9,
+      "theme_number": 1,
+      "theme": "School Life",
+      "cefr": "B1.1",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi/unite/533",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Ülkeler, milliyetler, diller",
+          "başkentler ve turistik yerler",
+          "ülkelerde yapılacak etkinlikler",
+          "millî günler"
+        ],
+        "vocabulary": [
+          {
+            "en": "sightseeing",
+            "tr": "turistik gezi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tourist attraction",
+            "tr": "turistik cazibe noktası",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "trip",
+            "tr": "gezi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "journey",
+            "tr": "yolculuk",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "location",
+            "tr": "konum",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "historical site",
+            "tr": "tarihî alan",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "palace",
+            "tr": "saray",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "square",
+            "tr": "meydan",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tower",
+            "tr": "kule",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "castle",
+            "tr": "kale",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "monument",
+            "tr": "anıt",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "art museum",
+            "tr": "sanat müzesi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "boat ride",
+            "tr": "tekne gezisi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "native language",
+            "tr": "ana dil",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "fjord",
+            "tr": "fiyort",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "ancient",
+            "tr": "antik",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "fascinating",
+            "tr": "büyüleyici",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "fluently",
+            "tr": "akıcı biçimde",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "head to",
+            "tr": "yönelmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "be famous for",
+            "tr": "ile ünlü olmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "Poland",
+            "tr": "Polonya",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "Norway",
+            "tr": "Norveç",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "Hungary",
+            "tr": "Macaristan",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "Azerbaijan",
+            "tr": "Azerbaycan",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Present be",
+          "can (ability, possibility)"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "Let me introduce myself."
+        ],
+        "phonology": "Vowel a; consonants b/c/d"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "visit a historical site",
+          "speak a language fluently",
+          "take a boat ride"
+        ],
+        "sentences": [
+          "Our town is famous for its ancient castle.",
+          "Tourists can visit several museums here."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.9.2",
+      "grade": 9,
+      "theme_number": 2,
+      "theme": "Classroom Life",
+      "cefr": "B1.1",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi/unite/534",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Sınıf arkadaşları, dostluklar, günlük ve ders çalışma rutinleri ve alışkanlıklar"
+        ],
+        "vocabulary": [
+          {
+            "en": "wake up",
+            "tr": "uyanmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "get dressed",
+            "tr": "giyinmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "charge a phone",
+            "tr": "telefonu şarj etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "check emails",
+            "tr": "e-postaları kontrol etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "attend classes",
+            "tr": "derslere katılmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "have a break",
+            "tr": "mola vermek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "return home",
+            "tr": "eve dönmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "relax",
+            "tr": "dinlenmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "run errands",
+            "tr": "ufak tefek işleri halletmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "task",
+            "tr": "görev",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "plan",
+            "tr": "planlamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "participate",
+            "tr": "katılmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "repeat",
+            "tr": "tekrarlamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "take notes",
+            "tr": "not almak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "last",
+            "tr": "sürmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "focus",
+            "tr": "odaklanmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "highlight",
+            "tr": "vurgulamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "keep up with",
+            "tr": "ayak uydurmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "occasionally",
+            "tr": "ara sıra",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "neatly",
+            "tr": "düzenli biçimde",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Simple Present",
+          "subject–verb agreement"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "Hit the books!",
+          "learn by heart"
+        ],
+        "phonology": "Vowel e; consonants f/g/h"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "attend classes regularly",
+          "highlight key words",
+          "focus on a task"
+        ],
+        "sentences": [
+          "Elif reviews her notes before class.",
+          "Our lessons usually last forty minutes."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.9.3",
+      "grade": 9,
+      "theme_number": 3,
+      "theme": "Personal Life: Physical Appearance & Personality",
+      "cefr": "B1.1",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/535",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Fiziksel görünüm ve kişilik özellikleri"
+        ],
+        "vocabulary": [
+          {
+            "en": "plump",
+            "tr": "dolgun",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "slim",
+            "tr": "ince yapılı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "well-built",
+            "tr": "iri yapılı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "wavy",
+            "tr": "dalgalı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "curly",
+            "tr": "kıvırcık",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "straight",
+            "tr": "düz",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "middle-aged",
+            "tr": "orta yaşlı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "elderly",
+            "tr": "ileri yaşlı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "attractive",
+            "tr": "çekici",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "confident",
+            "tr": "öz güvenli",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "cheerful",
+            "tr": "neşeli",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "outgoing",
+            "tr": "dışa dönük",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "careless",
+            "tr": "dikkatsiz",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "calm",
+            "tr": "sakin",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "shy",
+            "tr": "utangaç",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "forgetful",
+            "tr": "unutkan",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "honest",
+            "tr": "dürüst",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "brave",
+            "tr": "cesur",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "gentle",
+            "tr": "nazik",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "generous",
+            "tr": "cömert",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "moody",
+            "tr": "değişken ruh hâlli",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "look like",
+            "tr": "benzemek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "seem",
+            "tr": "görünmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Simple Present including be",
+          "subject–verb agreement",
+          "too/enough"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "You look amazing!"
+        ],
+        "phonology": "Vowel i; consonants j/k/l"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "have curly hair",
+          "a cheerful person",
+          "confident enough"
+        ],
+        "sentences": [
+          "Deniz seems calm and confident.",
+          "He is old enough to join the club."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.9.4",
+      "grade": 9,
+      "theme_number": 4,
+      "theme": "Family Life",
+      "cefr": "B1.1",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi/unite/536",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Aile üyelerinin meslekleri, iş rutinleri, iş etkinlikleri ve iş yerleri"
+        ],
+        "vocabulary": [
+          {
+            "en": "bank clerk",
+            "tr": "banka memuru",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "security guard",
+            "tr": "güvenlik görevlisi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "pharmacist",
+            "tr": "eczacı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "photographer",
+            "tr": "fotoğrafçı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "journalist",
+            "tr": "gazeteci",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "architect",
+            "tr": "mimar",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "accountant",
+            "tr": "muhasebeci",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "programmer",
+            "tr": "programcı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "psychologist",
+            "tr": "psikolog",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "content creator",
+            "tr": "içerik üreticisi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "digital marketer",
+            "tr": "dijital pazarlamacı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "client",
+            "tr": "müşteri",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "pharmacy",
+            "tr": "eczane",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "news agency",
+            "tr": "haber ajansı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "law firm",
+            "tr": "hukuk bürosu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "clinic",
+            "tr": "klinik",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "remotely",
+            "tr": "uzaktan",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "serve",
+            "tr": "servis etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "design",
+            "tr": "tasarlamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "defend",
+            "tr": "savunmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "advise",
+            "tr": "tavsiyede bulunmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "develop",
+            "tr": "geliştirmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "retire",
+            "tr": "emekli olmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "nephew",
+            "tr": "erkek yeğen",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "niece",
+            "tr": "kız yeğen",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Simple Present (all forms)",
+          "place prepositions at/in/on"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "in charge of",
+          "responsible for"
+        ],
+        "phonology": "Vowel o; consonants m/n/p"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "design buildings",
+          "develop software",
+          "report news"
+        ],
+        "sentences": [
+          "My cousin works at a photography studio.",
+          "An architect designs buildings."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.9.5",
+      "grade": 9,
+      "theme_number": 5,
+      "theme": "Life in the House & Neighbourhood",
+      "cefr": "B1.1",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi/unite/537",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Ev türleri, odalar, mobilyalar ve ev içi etkinlikler"
+        ],
+        "vocabulary": [
+          {
+            "en": "detached house",
+            "tr": "müstakil ev",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "terraced house",
+            "tr": "sıra ev",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "block of flats",
+            "tr": "apartman bloğu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "cottage",
+            "tr": "kır evi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "bungalow",
+            "tr": "tek katlı ev",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "penthouse",
+            "tr": "çatı katı dairesi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "utility room",
+            "tr": "çamaşır odası",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "corridor",
+            "tr": "koridor",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "wardrobe",
+            "tr": "gardırop",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "bedside table",
+            "tr": "komodin",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "cupboard",
+            "tr": "dolap",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "basin",
+            "tr": "lavabo",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "hoover",
+            "tr": "elektrik süpürgesi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "freezer",
+            "tr": "dondurucu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "dishwasher",
+            "tr": "bulaşık makinesi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "cushion",
+            "tr": "minder",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "curtains",
+            "tr": "perdeler",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "rug",
+            "tr": "kilim",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "spacious",
+            "tr": "ferah",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "stylish",
+            "tr": "şık",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "harmonious",
+            "tr": "uyumlu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "iron",
+            "tr": "ütülemek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tidy up",
+            "tr": "toparlamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Simple Present",
+          "present time expressions",
+          "Present Continuous",
+          "possessive adjectives"
+        ],
+        "background_grammar": null,
+        "social_language": null,
+        "phonology": null
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "set the table",
+          "wash the dishes",
+          "do the laundry"
+        ],
+        "sentences": [
+          "We live in a spacious flat.",
+          "My brother is washing the dishes at the moment."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.9.6",
+      "grade": 9,
+      "theme_number": 6,
+      "theme": "Life in the City & Country",
+      "cefr": "B1.1",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi/unite/538",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Şehirde yerel ve uluslararası yemek kültürü ve yemek festivalleri"
+        ],
+        "vocabulary": [
+          {
+            "en": "cuisine",
+            "tr": "mutfak kültürü",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "street food",
+            "tr": "sokak yemeği",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "feast",
+            "tr": "ziyafet",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "ingredients",
+            "tr": "malzemeler",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "cream",
+            "tr": "krema",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "sweetcorn",
+            "tr": "tatlı mısır",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "cereal",
+            "tr": "tahıl",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "seafood",
+            "tr": "deniz ürünleri",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "salmon",
+            "tr": "somon",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "beef",
+            "tr": "sığır eti",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tuna",
+            "tr": "ton balığı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "aubergine",
+            "tr": "patlıcan",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "spinach",
+            "tr": "ıspanak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "vinegar",
+            "tr": "sirke",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "courgette",
+            "tr": "kabak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "stew",
+            "tr": "güveç",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "noodles",
+            "tr": "erişte",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "curry",
+            "tr": "köri yemeği",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "omelette",
+            "tr": "omlet",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "savoury",
+            "tr": "tuzlu veya baharatlı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "juicy",
+            "tr": "sulu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tender",
+            "tr": "yumuşak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "vendor",
+            "tr": "satıcı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "stir",
+            "tr": "karıştırmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Simple Present with or/wh-questions",
+          "Present Continuous",
+          "comparison of the two"
+        ],
+        "background_grammar": null,
+        "social_language": null,
+        "phonology": null
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "stir the sauce",
+          "taste street food",
+          "serve a dish"
+        ],
+        "sentences": [
+          "Do you prefer spicy or creamy soup?",
+          "The chef usually serves rice, but today she is preparing noodles."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.9.7",
+      "grade": 9,
+      "theme_number": 7,
+      "theme": "Life in the World & Nature",
+      "cefr": "B1.1",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/539",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Doğa, nesli tehlikedeki hayvanlar, doğal yaşam koşulları ve yaşam alanlarının korunması"
+        ],
+        "vocabulary": [
+          {
+            "en": "polar bear",
+            "tr": "kutup ayısı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "sea turtle",
+            "tr": "deniz kaplumbağası",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "cheetah",
+            "tr": "çita",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "grasslands",
+            "tr": "otlaklar",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "rainforests",
+            "tr": "yağmur ormanları",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "woodlands",
+            "tr": "ağaçlık alanlar",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "survive",
+            "tr": "hayatta kalmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "breed",
+            "tr": "üremek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "donate",
+            "tr": "bağış yapmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "prevent",
+            "tr": "önlemek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "threaten",
+            "tr": "tehdit etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "reduce",
+            "tr": "azaltmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "affect",
+            "tr": "etkilemek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "shelter",
+            "tr": "barınak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "food source",
+            "tr": "besin kaynağı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "wildlife",
+            "tr": "yaban hayatı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "overhunting",
+            "tr": "aşırı avlanma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "overfishing",
+            "tr": "aşırı balıkçılık",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "habitat loss",
+            "tr": "yaşam alanı kaybı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "survival",
+            "tr": "hayatta kalma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "renewable",
+            "tr": "yenilenebilir",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "illegal",
+            "tr": "yasa dışı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Simple Present",
+          "Past Simple be and there was/were",
+          "should"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "Spread the word!"
+        ],
+        "phonology": "Diphthongs ea/ee; consonants w/x"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "protect wildlife",
+          "prevent habitat loss",
+          "donate money"
+        ],
+        "sentences": [
+          "Sea turtles need safe beaches.",
+          "We should reduce marine pollution."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.9.8",
+      "grade": 9,
+      "theme_number": 8,
+      "theme": "Life in the Universe & Future",
+      "cefr": "B1.1",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi/unite/540",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Film türleri",
+          "gelecek temalı filmler, fikirler ve teknoloji"
+        ],
+        "vocabulary": [
+          {
+            "en": "comedy",
+            "tr": "komedi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "thriller",
+            "tr": "gerilim filmi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "mystery",
+            "tr": "gizem",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "documentary",
+            "tr": "belgesel",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "biographical",
+            "tr": "biyografik",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "science fiction",
+            "tr": "bilim kurgu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "alien invasion",
+            "tr": "uzaylı istilası",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "time travel",
+            "tr": "zaman yolculuğu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "time loop",
+            "tr": "zaman döngüsü",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "space exploration",
+            "tr": "uzay keşfi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "invention",
+            "tr": "icat",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "discovery",
+            "tr": "keşif",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "director",
+            "tr": "yönetmen",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "crew",
+            "tr": "ekip",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "virtual reality",
+            "tr": "sanal gerçeklik",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "myth",
+            "tr": "mit",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "discover",
+            "tr": "keşfetmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "invent",
+            "tr": "icat etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "adapt",
+            "tr": "uyum sağlamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "futuristic",
+            "tr": "geleceğe ilişkin",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "robotic",
+            "tr": "robotik",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "artificial",
+            "tr": "yapay",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "optimistic",
+            "tr": "iyimser",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "epic",
+            "tr": "destansı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Simple Future (affirmative, negative, interrogative)"
+        ],
+        "background_grammar": [
+          "Simple Present"
+        ],
+        "social_language": [
+          "not my cup of tea"
+        ],
+        "phonology": "Diphthong /əʊ/; consonants y/z"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "direct a film",
+          "invent a robot",
+          "explore space"
+        ],
+        "sentences": [
+          "Will robots help people in the future?",
+          "I think virtual reality will change films."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.10.1",
+      "grade": 10,
+      "theme_number": 1,
+      "theme": "School Life & Education",
+      "cefr": "B1.2",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/541",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Dünyadaki okul türleri",
+          "normal ve ders dışı etkinlikler",
+          "okul kaygısı ve stres",
+          "millî günler"
+        ],
+        "vocabulary": [
+          {
+            "en": "educational system",
+            "tr": "eğitim sistemi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "diploma",
+            "tr": "diploma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "qualification",
+            "tr": "yeterlilik",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "graduate",
+            "tr": "mezun olmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "succeed",
+            "tr": "başarılı olmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "nursery",
+            "tr": "kreş",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "boarding school",
+            "tr": "yatılı okul",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "private school",
+            "tr": "özel okul",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "staffroom",
+            "tr": "öğretmenler odası",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "courtyard",
+            "tr": "avlu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "locker room",
+            "tr": "soyunma odası",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "classwork",
+            "tr": "sınıf çalışması",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "quiz",
+            "tr": "kısa sınav",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "presentation",
+            "tr": "sunum",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "laboratory work",
+            "tr": "laboratuvar çalışması",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "gymnastics",
+            "tr": "jimnastik",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "sculpture",
+            "tr": "heykel",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "coding club",
+            "tr": "kodlama kulübü",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "spelling bee",
+            "tr": "yazım yarışması",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "anxiety",
+            "tr": "kaygı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "time management",
+            "tr": "zaman yönetimi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "perfectionist",
+            "tr": "mükemmeliyetçi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Simple Present vs Present Continuous",
+          "something/anything/nothing",
+          "question tags",
+          "frequency adverbs",
+          "who/where/when/how/why/what kind of/what ... like",
+          "must/can't (deduction)",
+          "object pronouns"
+        ],
+        "background_grammar": null,
+        "social_language": null,
+        "phonology": null
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "manage anxiety",
+          "earn a diploma",
+          "join a coding club"
+        ],
+        "sentences": [
+          "The pupils are preparing a presentation now.",
+          "She must be at school because her bicycle is outside."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.10.2",
+      "grade": 10,
+      "theme_number": 2,
+      "theme": "Classroom Life & Learning",
+      "cefr": "B1.2",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/542",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Sınıfta öğrenme etkinlikleri",
+          "kişisel öğrenme biçimleri",
+          "eğitim teknolojileri"
+        ],
+        "vocabulary": [
+          {
+            "en": "role-play",
+            "tr": "rol yapma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "interactive activity",
+            "tr": "etkileşimli etkinlik",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "brainstorming",
+            "tr": "beyin fırtınası",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "summarise",
+            "tr": "özetlemek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "analyse",
+            "tr": "analiz etmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "define",
+            "tr": "tanımlamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "conclude",
+            "tr": "sonuca varmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "note-taking",
+            "tr": "not alma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "mind mapping",
+            "tr": "zihin haritalama",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "repetition",
+            "tr": "tekrar",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "self-assessment",
+            "tr": "öz değerlendirme",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "visualise",
+            "tr": "görselleştirmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "connection",
+            "tr": "bağlantı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "keyboard",
+            "tr": "klavye",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "homepage",
+            "tr": "ana sayfa",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "artificial intelligence",
+            "tr": "yapay zekâ",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "file",
+            "tr": "dosya",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "access",
+            "tr": "erişmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "upload",
+            "tr": "yüklemek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "delete",
+            "tr": "silmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "switch on",
+            "tr": "açmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "switch off",
+            "tr": "kapatmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "log in",
+            "tr": "oturum açmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "log out",
+            "tr": "oturumu kapatmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Will",
+          "be going to",
+          "question tags",
+          "should/ought to",
+          "must/have to",
+          "reflexive pronouns",
+          "can",
+          "might",
+          "possessive pronouns",
+          "possessive 's"
+        ],
+        "background_grammar": null,
+        "social_language": null,
+        "phonology": null
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "upload a file",
+          "summarise a text",
+          "conduct a self-assessment"
+        ],
+        "sentences": [
+          "We are going to analyse the results tomorrow.",
+          "Students must not share their passwords."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.10.3",
+      "grade": 10,
+      "theme_number": 3,
+      "theme": "Personal Life & Well-Being",
+      "cefr": "B1.2",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/543",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Vücut bölümleri ve hastalıklar",
+          "insan doğası ve iyi oluş",
+          "moda tercihleri"
+        ],
+        "vocabulary": [
+          {
+            "en": "forehead",
+            "tr": "alın",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "eyebrow",
+            "tr": "kaş",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "eyelash",
+            "tr": "kirpik",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "chin",
+            "tr": "çene",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "chest",
+            "tr": "göğüs",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tongue",
+            "tr": "dil",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "fever",
+            "tr": "ateş",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "cough",
+            "tr": "öksürük",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "sore throat",
+            "tr": "boğaz ağrısı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "allergy",
+            "tr": "alerji",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "chickenpox",
+            "tr": "suçiçeği",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "measles",
+            "tr": "kızamık",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "emergency",
+            "tr": "acil durum",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "breathe",
+            "tr": "nefes almak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "painful",
+            "tr": "ağrılı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "empathy",
+            "tr": "empati",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "social connection",
+            "tr": "sosyal bağ",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "digital detox",
+            "tr": "dijital detoks",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "self-care",
+            "tr": "öz bakım",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "compassionate",
+            "tr": "şefkatli",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "courageous",
+            "tr": "cesur",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "vintage",
+            "tr": "eski tarz",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "denim",
+            "tr": "kot kumaşı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "striped",
+            "tr": "çizgili",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "checked",
+            "tr": "kareli",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Mixed future forms (revision)",
+          "can (revision)",
+          "comparatives (revision)",
+          "Simple Present vs Present Continuous for future",
+          "should",
+          "could",
+          "adjectives including -ing/-ed",
+          "as...as/same...as/like/alike"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "fit as a fiddle"
+        ],
+        "phonology": "Vowel e; consonants f/g/h"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "feel dizzy",
+          "practise self-care",
+          "wear a striped shirt"
+        ],
+        "sentences": [
+          "You should rest if you have a fever.",
+          "Her new scarf is as colourful as mine."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.10.4",
+      "grade": 10,
+      "theme_number": 4,
+      "theme": "Family Life & Home",
+      "cefr": "B1.2",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/544",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Aile üyelerinin geçmişteki ve bugünkü rutinleri",
+          "spor ve film hobileri",
+          "dünya genelinde aile ve ev türleri"
+        ],
+        "vocabulary": [
+          {
+            "en": "sibling",
+            "tr": "kardeş",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "distant relative",
+            "tr": "uzak akraba",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "commute",
+            "tr": "işe gidip gelmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "run errands",
+            "tr": "ufak tefek işleri halletmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "household chores",
+            "tr": "ev işleri",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "dusting",
+            "tr": "toz alma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "laundry",
+            "tr": "çamaşır",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "ironing",
+            "tr": "ütü yapma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "single-parent family",
+            "tr": "tek ebeveynli aile",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "nuclear family",
+            "tr": "çekirdek aile",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "attached house",
+            "tr": "bitişik ev",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "igloo",
+            "tr": "iglo",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "hut",
+            "tr": "kulübe",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "houseboat",
+            "tr": "tekne ev",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "farmhouse",
+            "tr": "çiftlik evi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "treehouse",
+            "tr": "ağaç ev",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "jogging",
+            "tr": "hafif koşu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "trekking",
+            "tr": "uzun doğa yürüyüşü",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "archery",
+            "tr": "okçuluk",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "extreme sports",
+            "tr": "ekstrem sporlar",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "romantic comedy",
+            "tr": "romantik komedi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "sitcom",
+            "tr": "durum komedisi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Simple Past including was/were and there was/were, regular/irregular verbs",
+          "question tags",
+          "could (past ability)",
+          "used to"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "keep your chin up",
+          "pull my leg"
+        ],
+        "phonology": "Vowel i; consonants j/k/l"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "empty the dishwasher",
+          "do the ironing",
+          "go trekking"
+        ],
+        "sentences": [
+          "My grandparents used to live in a farmhouse.",
+          "My sister could ride a horse when she was younger."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.10.5",
+      "grade": 10,
+      "theme_number": 5,
+      "theme": "Life in the Neighbourhood, City & Social Life",
+      "cefr": "B1.2",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/545",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Eğlence ve spor mekânlarındaki etkinlikler",
+          "hizmetlerden yardım alma",
+          "ulaşım türlerinin avantaj ve dezavantajları"
+        ],
+        "vocabulary": [
+          {
+            "en": "chill out",
+            "tr": "rahatlamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "popcorn",
+            "tr": "patlamış mısır",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "fitness class",
+            "tr": "fitness dersi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tournament",
+            "tr": "turnuva",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "Pilates",
+            "tr": "pilates",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "first-aid kit",
+            "tr": "ilk yardım çantası",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "bandage",
+            "tr": "bandaj",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "medicine",
+            "tr": "ilaç",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "blood pressure",
+            "tr": "kan basıncı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "check-up",
+            "tr": "kontrol muayenesi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "ferry",
+            "tr": "feribot",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "motorbike",
+            "tr": "motosiklet",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "tram",
+            "tr": "tramvay",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "lorry",
+            "tr": "kamyon",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "e-scooter",
+            "tr": "elektrikli skuter",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "eco-friendly",
+            "tr": "çevre dostu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "reliable",
+            "tr": "güvenilir",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "efficient",
+            "tr": "verimli",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "affordable",
+            "tr": "uygun fiyatlı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "convenient",
+            "tr": "elverişli",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "time-saving",
+            "tr": "zaman kazandıran",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "time-consuming",
+            "tr": "zaman alan",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "polluting",
+            "tr": "kirletici",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "delay",
+            "tr": "gecikme",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Past Continuous",
+          "Past Simple vs Past Continuous",
+          "question tags"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "pop to the market"
+        ],
+        "phonology": null
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "check blood pressure",
+          "attend fitness classes",
+          "take a ferry"
+        ],
+        "sentences": [
+          "I was travelling by tram when you called.",
+          "The ferry was late yesterday, wasn't it?"
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.10.6",
+      "grade": 10,
+      "theme_number": 6,
+      "theme": "Life in the World & Culture",
+      "cefr": "B1.2",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/546",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Kıtalar, ülkeler ve milliyetler",
+          "yiyecek alışverişi ve tercihler",
+          "dünya mutfakları"
+        ],
+        "vocabulary": [
+          {
+            "en": "cashier",
+            "tr": "kasiyer",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "shelf",
+            "tr": "raf",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "trolley",
+            "tr": "alışveriş arabası",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "receipt",
+            "tr": "fiş",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "discount",
+            "tr": "indirim",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "vegetarian",
+            "tr": "vejetaryen",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "vegan",
+            "tr": "vegan",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "snack",
+            "tr": "atıştırmalık",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "main course",
+            "tr": "ana yemek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "starter",
+            "tr": "başlangıç yemeği",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "garlic",
+            "tr": "sarımsak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "grapes",
+            "tr": "üzüm",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "mushroom",
+            "tr": "mantar",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "savoury",
+            "tr": "tuzlu veya baharatlı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "fried",
+            "tr": "kızartılmış",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "baked",
+            "tr": "fırınlanmış",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "grilled",
+            "tr": "ızgara",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "gluten-free",
+            "tr": "glütensiz",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "dairy-free",
+            "tr": "süt ürünü içermeyen",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "sugar-free",
+            "tr": "şekersiz",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "halal",
+            "tr": "helal",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "chopsticks",
+            "tr": "yemek çubukları",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "croissant",
+            "tr": "kruvasan",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Present Perfect with how long/since/for/already/just",
+          "question tags",
+          "be able to across tenses",
+          "countable/uncountable and some/any/much/many",
+          "need/needn't"
+        ],
+        "background_grammar": null,
+        "social_language": null,
+        "phonology": null
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "keep the receipt",
+          "buy fresh ingredients",
+          "order a main course"
+        ],
+        "sentences": [
+          "I have already bought the ingredients.",
+          "How many mushrooms do we need?"
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.10.7",
+      "grade": 10,
+      "theme_number": 7,
+      "theme": "Life in Nature & Global Problems",
+      "cefr": "B1.2",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/547",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Doğal kaynaklar",
+          "kaynaklarla ilgili küresel sorunlar",
+          "kaynakların korunması"
+        ],
+        "vocabulary": [
+          {
+            "en": "renewable resources",
+            "tr": "yenilenebilir kaynaklar",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "non-renewable resources",
+            "tr": "yenilenemez kaynaklar",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "solar energy",
+            "tr": "güneş enerjisi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "wind energy",
+            "tr": "rüzgâr enerjisi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "geothermal energy",
+            "tr": "jeotermal enerji",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "freshwater",
+            "tr": "tatlı su",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "groundwater",
+            "tr": "yer altı suyu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "deforestation",
+            "tr": "ormansızlaşma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "soil pollution",
+            "tr": "toprak kirliliği",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "habitat destruction",
+            "tr": "yaşam alanı tahribatı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "global warming",
+            "tr": "küresel ısınma",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "climate change",
+            "tr": "iklim değişikliği",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "landslide",
+            "tr": "heyelan",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "flood",
+            "tr": "sel",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "biodiversity",
+            "tr": "biyoçeşitlilik",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "energy crisis",
+            "tr": "enerji krizi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "water shortage",
+            "tr": "su kıtlığı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "overpopulation",
+            "tr": "aşırı nüfus",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "urbanisation",
+            "tr": "kentleşme",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "industrialisation",
+            "tr": "sanayileşme",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "poverty",
+            "tr": "yoksulluk",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "carbon footprint",
+            "tr": "karbon ayak izi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "greenhouse gases",
+            "tr": "sera gazları",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "reuse",
+            "tr": "yeniden kullanmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "limit",
+            "tr": "sınırlamak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Defining relative clauses (that/which/who)",
+          "so (cause/result)"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "tipping point"
+        ],
+        "phonology": "Vowel u; consonants v/w"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "reduce consumption",
+          "raise awareness",
+          "use energy efficiently"
+        ],
+        "sentences": [
+          "People who save water help protect freshwater resources.",
+          "The town uses wind energy, so it consumes less fossil fuel."
+        ],
+        "readings": []
+      }
+    },
+    {
+      "theme_id": "ENG.10.8",
+      "grade": 10,
+      "theme_number": 8,
+      "theme": "Life in the Universe & the Future",
+      "cefr": "B1.2",
+      "category": "high-school",
+      "source_url": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/548",
+      "verification_status": "source_checked_partial",
+      "official": {
+        "subthemes_tr": [
+          "Gezegenler ve uzay",
+          "evrende yaşam",
+          "uzay araştırmaları"
+        ],
+        "vocabulary": [
+          {
+            "en": "universe",
+            "tr": "evren",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "galaxy",
+            "tr": "galaksi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "Milky Way",
+            "tr": "Samanyolu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "solar system",
+            "tr": "Güneş sistemi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "satellite",
+            "tr": "uydu",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "meteor",
+            "tr": "meteor",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "asteroid",
+            "tr": "asteroit",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "comet",
+            "tr": "kuyruklu yıldız",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "orbit",
+            "tr": "yörünge",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "revolve",
+            "tr": "dönmek",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "celestial",
+            "tr": "göksel",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "atmosphere",
+            "tr": "atmosfer",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "creature",
+            "tr": "canlı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "space colony",
+            "tr": "uzay kolonisi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "mysterious",
+            "tr": "gizemli",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "space mission",
+            "tr": "uzay görevi",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "telescope",
+            "tr": "teleskop",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "astronaut",
+            "tr": "astronot",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "spacecraft",
+            "tr": "uzay aracı",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "rocket",
+            "tr": "roket",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "space shuttle",
+            "tr": "uzay mekiği",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "space capsule",
+            "tr": "uzay kapsülü",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "launch",
+            "tr": "fırlatmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "take off",
+            "tr": "havalanmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          },
+          {
+            "en": "land",
+            "tr": "iniş yapmak",
+            "gloss_origin": "editorial",
+            "target_or_revision": "mixed_or_unspecified"
+          }
+        ],
+        "grammar": [
+          "Zero Conditional",
+          "First Conditional"
+        ],
+        "background_grammar": null,
+        "social_language": [
+          "It's a small world!"
+        ],
+        "phonology": "Consonants x/y/z"
+      },
+      "supplementary": {
+        "origin": "original_editorial",
+        "collocations": [
+          "launch a satellite",
+          "collect data",
+          "conduct experiments"
+        ],
+        "sentences": [
+          "If water freezes, it becomes ice.",
+          "If we build a better telescope, we will observe more distant galaxies."
+        ],
+        "readings": []
+      }
+    }
+  ]
+}
