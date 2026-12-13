@@ -1,0 +1,2 @@
+# Teacher Studio v0.1
+32 themes, direct URL sharing, mobile touch controls, local XP. Arcade has clickable moving targets; platform, POV and race are question-driven animated prototypes, not full free-movement games. Reading mode waits for authored passages. Academic category waits for separate dataset. No new cloud score writes, because existing Firestore rules only support legacy games. No paid dependencies. Review source-derived curriculum seed and original exercises before classroom use.
