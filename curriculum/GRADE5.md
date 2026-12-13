@@ -1,0 +1,2 @@
+# Grade 5 game pack
+Eight themes × five existing mission engines. Each theme includes the existing source-derived vocabulary selection, ten original translated collocations, ten original sentence examples (including the existing two), and two original reading passages with five questions each. Mixed race interleaves skills. Theme color and icon vary. The platform, POV and race remain question-driven prototypes rather than free movement games. No new external dependencies.

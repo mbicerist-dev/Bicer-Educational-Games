@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "title": "Biçer TYMM English Curriculum",
   "source": "MEB Türkiye Yüzyılı Maarif Modeli, official individual theme pages",
   "verified_on": "2026-12-13",
@@ -11,7 +11,8 @@
     "Vocabulary is a selected source-derived sample, including revision words where the source combines them; it is not an exhaustive official list. Turkish glosses are editorial.",
     "Social language is a selected set of short chunks, not exhaustive; phonology summaries are partial; null means not extracted, not absent from MEB.",
     "Collocations and sentences are original supplementary practice, not official MEB quotations; reading materials are not yet authored.",
-    "Do not use unreviewed items for official assessment."
+    "Do not use unreviewed items for official assessment.",
+    "Grade 5: original supplementary collocation translations, sentences and reading passages added; not MEB verbatim materials."
   ],
   "categories": [
     {
@@ -192,13 +193,175 @@
         "collocations": [
           "join a chess club",
           "wear a uniform",
-          "solve a problem"
+          "solve a problem",
+          "organise a meeting",
+          "read the notice board",
+          "visit the library",
+          "follow school rules",
+          "meet the coach",
+          "play on the sports field",
+          "enter the lab"
         ],
         "sentences": [
           "We like playing chess after school.",
-          "You mustn't fight in the canteen."
+          "You mustn't fight in the canteen.",
+          "I like reading in the library.",
+          "She wears a uniform at school.",
+          "We mustn't shout in the lab.",
+          "Who is your chess coach?",
+          "The secretary works near the gate.",
+          "Please read the notice board.",
+          "They can't fight at school.",
+          "Our school has a drama club."
         ],
-        "readings": []
+        "readings": [
+          {
+            "text": "Mina likes playing chess. She wears her uniform every day. On Monday, she visits the library after lunch. Her friend Ali joins the drama club. They mustn't make noise in the library.",
+            "questions": [
+              {
+                "prompt": "What does Mina like playing?",
+                "correct": "chess",
+                "options": [
+                  "chess",
+                  "football",
+                  "basketball"
+                ]
+              },
+              {
+                "prompt": "Where does Mina go after lunch?",
+                "correct": "the library",
+                "options": [
+                  "the library",
+                  "the gym",
+                  "the gate"
+                ]
+              },
+              {
+                "prompt": "Which club does Ali join?",
+                "correct": "drama club",
+                "options": [
+                  "drama club",
+                  "chess club",
+                  "music club"
+                ]
+              },
+              {
+                "prompt": "What mustn't they do in the library?",
+                "correct": "make noise",
+                "options": [
+                  "make noise",
+                  "read books",
+                  "sit down"
+                ]
+              },
+              {
+                "prompt": "When does Mina visit the library?",
+                "correct": "Monday",
+                "options": [
+                  "Monday",
+                  "Friday",
+                  "Sunday"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Our school has a new sports field. The coach organises a game on Friday. Ece likes running, but her friend likes playing chess. They read the notice board before class. Everyone must follow the school rules.",
+            "questions": [
+              {
+                "prompt": "Who organises the game?",
+                "correct": "the coach",
+                "options": [
+                  "the coach",
+                  "the secretary",
+                  "Ece"
+                ]
+              },
+              {
+                "prompt": "When is the game?",
+                "correct": "Friday",
+                "options": [
+                  "Friday",
+                  "Monday",
+                  "Tuesday"
+                ]
+              },
+              {
+                "prompt": "What does Ece like?",
+                "correct": "running",
+                "options": [
+                  "running",
+                  "singing",
+                  "fishing"
+                ]
+              },
+              {
+                "prompt": "What does her friend like?",
+                "correct": "playing chess",
+                "options": [
+                  "playing chess",
+                  "cycling",
+                  "swimming"
+                ]
+              },
+              {
+                "prompt": "What do they read?",
+                "correct": "the notice board",
+                "options": [
+                  "the notice board",
+                  "a menu",
+                  "a map"
+                ]
+              }
+            ]
+          }
+        ],
+        "collocation_pairs": [
+          {
+            "en": "join a chess club",
+            "tr": "satranç kulübüne katılmak"
+          },
+          {
+            "en": "wear a uniform",
+            "tr": "üniforma giymek"
+          },
+          {
+            "en": "solve a problem",
+            "tr": "bir problemi çözmek"
+          },
+          {
+            "en": "organise a meeting",
+            "tr": "toplantı düzenlemek"
+          },
+          {
+            "en": "read the notice board",
+            "tr": "duyuru panosunu okumak"
+          },
+          {
+            "en": "visit the library",
+            "tr": "kütüphaneye gitmek"
+          },
+          {
+            "en": "follow school rules",
+            "tr": "okul kurallarına uymak"
+          },
+          {
+            "en": "meet the coach",
+            "tr": "antrenörle buluşmak"
+          },
+          {
+            "en": "play on the sports field",
+            "tr": "spor sahasında oynamak"
+          },
+          {
+            "en": "enter the lab",
+            "tr": "laboratuvara girmek"
+          }
+        ],
+        "world": {
+          "icon": "🏫",
+          "palette": "#8fc9bc"
+        }
       }
     },
     {
@@ -371,13 +534,175 @@
         "collocations": [
           "raise your hand",
           "borrow a dictionary",
-          "follow the timetable"
+          "follow the timetable",
+          "tidy up the desk",
+          "bring a pencil case",
+          "pay attention",
+          "speak quietly",
+          "lend a rubber",
+          "take a break",
+          "clean the board"
         ],
         "sentences": [
           "There are two dictionaries on the desk.",
-          "What time does our science lesson finish?"
+          "What time does our science lesson finish?",
+          "There is a bookshelf in our classroom.",
+          "There are three pencils in my bag.",
+          "I borrow a dictionary from her.",
+          "Our lesson starts at nine.",
+          "What time is the break?",
+          "It is a quarter past ten.",
+          "He lends me a rubber.",
+          "We tidy up our desks every day."
         ],
-        "readings": []
+        "readings": [
+          {
+            "text": "Our English lesson starts at nine. There is a bookshelf next to the board. There are four dictionaries on it. Selin forgets her pencil, so I lend her one. At ten, we have a break.",
+            "questions": [
+              {
+                "prompt": "When does English start?",
+                "correct": "at nine",
+                "options": [
+                  "at nine",
+                  "at eight",
+                  "at eleven"
+                ]
+              },
+              {
+                "prompt": "Where is the bookshelf?",
+                "correct": "next to the board",
+                "options": [
+                  "next to the board",
+                  "outside",
+                  "under a desk"
+                ]
+              },
+              {
+                "prompt": "How many dictionaries are there?",
+                "correct": "four",
+                "options": [
+                  "four",
+                  "two",
+                  "six"
+                ]
+              },
+              {
+                "prompt": "What does Selin forget?",
+                "correct": "her pencil",
+                "options": [
+                  "her pencil",
+                  "her coat",
+                  "her bag"
+                ]
+              },
+              {
+                "prompt": "When is the break?",
+                "correct": "at ten",
+                "options": [
+                  "at ten",
+                  "at noon",
+                  "at nine"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "On Tuesday, Arda brings his pencil case to class. He reads the timetable carefully. Maths starts at a quarter past ten. He borrows a rubber from his friend. After the lesson, he tidies up his desk.",
+            "questions": [
+              {
+                "prompt": "What day is it?",
+                "correct": "Tuesday",
+                "options": [
+                  "Tuesday",
+                  "Monday",
+                  "Saturday"
+                ]
+              },
+              {
+                "prompt": "What does Arda bring?",
+                "correct": "his pencil case",
+                "options": [
+                  "his pencil case",
+                  "his guitar",
+                  "his lunch"
+                ]
+              },
+              {
+                "prompt": "What does he read?",
+                "correct": "the timetable",
+                "options": [
+                  "the timetable",
+                  "a menu",
+                  "a letter"
+                ]
+              },
+              {
+                "prompt": "When does maths start?",
+                "correct": "10:15",
+                "options": [
+                  "10:15",
+                  "10:45",
+                  "12:00"
+                ]
+              },
+              {
+                "prompt": "What does he borrow?",
+                "correct": "a rubber",
+                "options": [
+                  "a rubber",
+                  "a book",
+                  "a ruler"
+                ]
+              }
+            ]
+          }
+        ],
+        "collocation_pairs": [
+          {
+            "en": "raise your hand",
+            "tr": "elini kaldırmak"
+          },
+          {
+            "en": "borrow a dictionary",
+            "tr": "sözlük ödünç almak"
+          },
+          {
+            "en": "follow the timetable",
+            "tr": "ders programına uymak"
+          },
+          {
+            "en": "tidy up the desk",
+            "tr": "sırayı toparlamak"
+          },
+          {
+            "en": "bring a pencil case",
+            "tr": "kalem kutusu getirmek"
+          },
+          {
+            "en": "pay attention",
+            "tr": "dikkat etmek"
+          },
+          {
+            "en": "speak quietly",
+            "tr": "sessizce konuşmak"
+          },
+          {
+            "en": "lend a rubber",
+            "tr": "silgi ödünç vermek"
+          },
+          {
+            "en": "take a break",
+            "tr": "mola vermek"
+          },
+          {
+            "en": "clean the board",
+            "tr": "tahtayı temizlemek"
+          }
+        ],
+        "world": {
+          "icon": "📚",
+          "palette": "#f3ce70"
+        }
       }
     },
     {
@@ -547,13 +872,175 @@
         "collocations": [
           "wear a scarf",
           "try on a jacket",
-          "read a magazine"
+          "read a magazine",
+          "wear comfortable boots",
+          "put on gloves",
+          "brush curly hair",
+          "choose an outfit",
+          "wear a necklace",
+          "get dressed",
+          "take off a coat"
         ],
         "sentences": [
           "My sister often wears her blue jacket.",
-          "He reads every evening, doesn't he?"
+          "He reads every evening, doesn't he?",
+          "She has curly hair.",
+          "I usually wear comfortable shoes.",
+          "My brother rarely wears a belt.",
+          "How often do you wear gloves?",
+          "Her coat is blue.",
+          "He likes his new boots.",
+          "You wear a scarf, don't you?",
+          "She reads magazines, doesn't she?"
         ],
-        "readings": []
+        "readings": [
+          {
+            "text": "Zeynep has curly hair. She usually wears trousers and a jumper. In winter, she wears gloves and a scarf. Her favourite colour is green. She rarely wears earrings.",
+            "questions": [
+              {
+                "prompt": "What is Zeynep's hair like?",
+                "correct": "curly",
+                "options": [
+                  "curly",
+                  "straight",
+                  "short"
+                ]
+              },
+              {
+                "prompt": "What does she usually wear?",
+                "correct": "trousers and a jumper",
+                "options": [
+                  "trousers and a jumper",
+                  "a swimsuit",
+                  "a dress"
+                ]
+              },
+              {
+                "prompt": "When does she wear gloves?",
+                "correct": "in winter",
+                "options": [
+                  "in winter",
+                  "in summer",
+                  "every night"
+                ]
+              },
+              {
+                "prompt": "What is her favourite colour?",
+                "correct": "green",
+                "options": [
+                  "green",
+                  "red",
+                  "blue"
+                ]
+              },
+              {
+                "prompt": "What does she rarely wear?",
+                "correct": "earrings",
+                "options": [
+                  "earrings",
+                  "trousers",
+                  "a jumper"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Can often walks to school. He wears comfortable boots on rainy days. His sister likes colourful outfits. She tries on a new raincoat on Saturday. Can rarely wears a necklace.",
+            "questions": [
+              {
+                "prompt": "How does Can often go to school?",
+                "correct": "on foot",
+                "options": [
+                  "on foot",
+                  "by boat",
+                  "by plane"
+                ]
+              },
+              {
+                "prompt": "When does he wear boots?",
+                "correct": "on rainy days",
+                "options": [
+                  "on rainy days",
+                  "at bedtime",
+                  "in the pool"
+                ]
+              },
+              {
+                "prompt": "What does his sister like?",
+                "correct": "colourful outfits",
+                "options": [
+                  "colourful outfits",
+                  "old maps",
+                  "chess"
+                ]
+              },
+              {
+                "prompt": "What does she try on?",
+                "correct": "a raincoat",
+                "options": [
+                  "a raincoat",
+                  "a belt",
+                  "a necklace"
+                ]
+              },
+              {
+                "prompt": "When does she try it on?",
+                "correct": "Saturday",
+                "options": [
+                  "Saturday",
+                  "Monday",
+                  "Thursday"
+                ]
+              }
+            ]
+          }
+        ],
+        "collocation_pairs": [
+          {
+            "en": "wear a scarf",
+            "tr": "atkı takmak"
+          },
+          {
+            "en": "try on a jacket",
+            "tr": "ceket denemek"
+          },
+          {
+            "en": "read a magazine",
+            "tr": "dergi okumak"
+          },
+          {
+            "en": "wear comfortable boots",
+            "tr": "rahat bot giymek"
+          },
+          {
+            "en": "put on gloves",
+            "tr": "eldiven takmak"
+          },
+          {
+            "en": "brush curly hair",
+            "tr": "kıvırcık saç taramak"
+          },
+          {
+            "en": "choose an outfit",
+            "tr": "kıyafet seçmek"
+          },
+          {
+            "en": "wear a necklace",
+            "tr": "kolye takmak"
+          },
+          {
+            "en": "get dressed",
+            "tr": "giyinmek"
+          },
+          {
+            "en": "take off a coat",
+            "tr": "palto çıkarmak"
+          }
+        ],
+        "world": {
+          "icon": "👟",
+          "palette": "#efacbf"
+        }
       }
     },
     {
@@ -714,13 +1201,175 @@
         "collocations": [
           "play a board game",
           "take care of a pet",
-          "have a picnic"
+          "have a picnic",
+          "ride a bicycle",
+          "play the guitar",
+          "set up a tent",
+          "go fishing",
+          "take a photo",
+          "brush your teeth",
+          "share a task"
         ],
         "sentences": [
           "Dad is setting up the tent now.",
-          "We usually cycle, but today we are fishing."
+          "We usually cycle, but today we are fishing.",
+          "Mum is playing the guitar.",
+          "My brother is riding his scooter.",
+          "We usually play board games.",
+          "They are taking photos now.",
+          "Dad is fishing, isn't he?",
+          "She takes care of our cat.",
+          "I am tidying my room.",
+          "We usually cycle on Sundays."
         ],
-        "readings": []
+        "readings": [
+          {
+            "text": "It is Sunday. The family is camping near a lake. Dad is setting up a tent. Mum is taking photos. Eren usually plays the guitar at home, but now he is fishing. His sister is riding her bicycle.",
+            "questions": [
+              {
+                "prompt": "Where is the family camping?",
+                "correct": "near a lake",
+                "options": [
+                  "near a lake",
+                  "in a city",
+                  "at school"
+                ]
+              },
+              {
+                "prompt": "What is Dad doing?",
+                "correct": "setting up a tent",
+                "options": [
+                  "setting up a tent",
+                  "cooking soup",
+                  "reading"
+                ]
+              },
+              {
+                "prompt": "Who is taking photos?",
+                "correct": "Mum",
+                "options": [
+                  "Mum",
+                  "Eren",
+                  "Dad"
+                ]
+              },
+              {
+                "prompt": "What is Eren doing now?",
+                "correct": "fishing",
+                "options": [
+                  "fishing",
+                  "playing guitar",
+                  "cycling"
+                ]
+              },
+              {
+                "prompt": "What is his sister riding?",
+                "correct": "a bicycle",
+                "options": [
+                  "a bicycle",
+                  "a horse",
+                  "a scooter"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Every Saturday, Ada takes care of her pet. Today, her family is having a barbecue. Her brother is playing a board game with their uncle. Ada is helping her mother. They usually relax together in the garden.",
+            "questions": [
+              {
+                "prompt": "When does Ada care for her pet?",
+                "correct": "Saturday",
+                "options": [
+                  "Saturday",
+                  "Tuesday",
+                  "Friday"
+                ]
+              },
+              {
+                "prompt": "What is the family having?",
+                "correct": "a barbecue",
+                "options": [
+                  "a barbecue",
+                  "a lesson",
+                  "a concert"
+                ]
+              },
+              {
+                "prompt": "Who is playing with her uncle?",
+                "correct": "her brother",
+                "options": [
+                  "her brother",
+                  "Ada",
+                  "her mother"
+                ]
+              },
+              {
+                "prompt": "Who is Ada helping?",
+                "correct": "her mother",
+                "options": [
+                  "her mother",
+                  "her uncle",
+                  "her brother"
+                ]
+              },
+              {
+                "prompt": "Where do they usually relax?",
+                "correct": "in the garden",
+                "options": [
+                  "in the garden",
+                  "in a library",
+                  "at the gym"
+                ]
+              }
+            ]
+          }
+        ],
+        "collocation_pairs": [
+          {
+            "en": "play a board game",
+            "tr": "kutu oyunu oynamak"
+          },
+          {
+            "en": "take care of a pet",
+            "tr": "evcil hayvanla ilgilenmek"
+          },
+          {
+            "en": "have a picnic",
+            "tr": "piknik yapmak"
+          },
+          {
+            "en": "ride a bicycle",
+            "tr": "bisiklete binmek"
+          },
+          {
+            "en": "play the guitar",
+            "tr": "gitar çalmak"
+          },
+          {
+            "en": "set up a tent",
+            "tr": "çadır kurmak"
+          },
+          {
+            "en": "go fishing",
+            "tr": "balık tutmaya gitmek"
+          },
+          {
+            "en": "take a photo",
+            "tr": "fotoğraf çekmek"
+          },
+          {
+            "en": "brush your teeth",
+            "tr": "dişlerini fırçalamak"
+          },
+          {
+            "en": "share a task",
+            "tr": "görevi paylaşmak"
+          }
+        ],
+        "world": {
+          "icon": "⛺",
+          "palette": "#c8d99b"
+        }
       }
     },
     {
@@ -900,13 +1549,175 @@
         "collocations": [
           "take a tour",
           "attend an event",
-          "hire a bike"
+          "hire a bike",
+          "visit a castle",
+          "repair a dishwasher",
+          "sit in an armchair",
+          "take the lift",
+          "walk through the square",
+          "visit an art gallery",
+          "clean the balcony"
         ],
         "sentences": [
           "There is a small museum near Ece's house.",
-          "The new gym is larger than the old one."
+          "The new gym is larger than the old one.",
+          "There is a tower in our town.",
+          "The square is bigger than our garden.",
+          "There are two shelves in my room.",
+          "Ece's flat has a balcony.",
+          "The coast is more peaceful than the city.",
+          "My father repairs the dishwasher.",
+          "The old castle is smaller than the palace.",
+          "There is an armchair near the window."
         ],
-        "readings": []
+        "readings": [
+          {
+            "text": "Our neighbourhood has a small art gallery and a gym. The gym is bigger than the gallery. There is an ancient tower near the square. We live in a flat with a balcony. My sister likes sitting in the armchair.",
+            "questions": [
+              {
+                "prompt": "What is bigger than the gallery?",
+                "correct": "the gym",
+                "options": [
+                  "the gym",
+                  "the balcony",
+                  "the armchair"
+                ]
+              },
+              {
+                "prompt": "What is near the square?",
+                "correct": "an ancient tower",
+                "options": [
+                  "an ancient tower",
+                  "a lake",
+                  "a forest"
+                ]
+              },
+              {
+                "prompt": "Where does the family live?",
+                "correct": "in a flat",
+                "options": [
+                  "in a flat",
+                  "in a castle",
+                  "in a tent"
+                ]
+              },
+              {
+                "prompt": "What does the flat have?",
+                "correct": "a balcony",
+                "options": [
+                  "a balcony",
+                  "a tower",
+                  "a gym"
+                ]
+              },
+              {
+                "prompt": "Where does the sister like sitting?",
+                "correct": "in the armchair",
+                "options": [
+                  "in the armchair",
+                  "on the roof",
+                  "in the lift"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Deniz visits the city centre on Saturday. There is a street fair in the square. He hires a bike and visits an old castle. The castle is quieter than the fair. Later, he attends an event at the art gallery.",
+            "questions": [
+              {
+                "prompt": "When does Deniz visit?",
+                "correct": "Saturday",
+                "options": [
+                  "Saturday",
+                  "Monday",
+                  "Wednesday"
+                ]
+              },
+              {
+                "prompt": "Where is the fair?",
+                "correct": "in the square",
+                "options": [
+                  "in the square",
+                  "in the gym",
+                  "on the roof"
+                ]
+              },
+              {
+                "prompt": "What does he hire?",
+                "correct": "a bike",
+                "options": [
+                  "a bike",
+                  "a boat",
+                  "a car"
+                ]
+              },
+              {
+                "prompt": "Which place is quieter?",
+                "correct": "the castle",
+                "options": [
+                  "the castle",
+                  "the fair",
+                  "the street"
+                ]
+              },
+              {
+                "prompt": "Where is the event?",
+                "correct": "the art gallery",
+                "options": [
+                  "the art gallery",
+                  "the castle",
+                  "the coast"
+                ]
+              }
+            ]
+          }
+        ],
+        "collocation_pairs": [
+          {
+            "en": "take a tour",
+            "tr": "geziye çıkmak"
+          },
+          {
+            "en": "attend an event",
+            "tr": "etkinliğe katılmak"
+          },
+          {
+            "en": "hire a bike",
+            "tr": "bisiklet kiralamak"
+          },
+          {
+            "en": "visit a castle",
+            "tr": "kale ziyaret etmek"
+          },
+          {
+            "en": "repair a dishwasher",
+            "tr": "bulaşık makinesini tamir etmek"
+          },
+          {
+            "en": "sit in an armchair",
+            "tr": "koltuğa oturmak"
+          },
+          {
+            "en": "take the lift",
+            "tr": "asansöre binmek"
+          },
+          {
+            "en": "walk through the square",
+            "tr": "meydandan yürümek"
+          },
+          {
+            "en": "visit an art gallery",
+            "tr": "sanat galerisine gitmek"
+          },
+          {
+            "en": "clean the balcony",
+            "tr": "balkonu temizlemek"
+          }
+        ],
+        "world": {
+          "icon": "🏙️",
+          "palette": "#a9c8ed"
+        }
       }
     },
     {
@@ -1078,13 +1889,175 @@
         "collocations": [
           "book a table",
           "pay in cash",
-          "slice the bread"
+          "slice the bread",
+          "boil the water",
+          "mash the potatoes",
+          "serve a meal",
+          "order a starter",
+          "add some garlic",
+          "recommend a dessert",
+          "leave a tip"
         ],
         "sentences": [
           "Can I order a bowl of soup?",
-          "How much flour have we got?"
+          "How much flour have we got?",
+          "Can I have a bowl of soup?",
+          "We have got some flour.",
+          "She has got three apples.",
+          "How much jam have you got?",
+          "How many bowls are there?",
+          "Can I book a table?",
+          "The sauce contains garlic.",
+          "We haven't got any beans."
         ],
-        "readings": []
+        "readings": [
+          {
+            "text": "At a restaurant, Elif orders a bowl of soup. Her father orders beef and beans. The chef uses fresh garlic in the sauce. Elif has got some money for dessert. She asks, 'Can I have ice cream?'",
+            "questions": [
+              {
+                "prompt": "What does Elif order first?",
+                "correct": "soup",
+                "options": [
+                  "soup",
+                  "beef",
+                  "cake"
+                ]
+              },
+              {
+                "prompt": "What does her father order?",
+                "correct": "beef and beans",
+                "options": [
+                  "beef and beans",
+                  "tuna",
+                  "bread"
+                ]
+              },
+              {
+                "prompt": "What is in the sauce?",
+                "correct": "garlic",
+                "options": [
+                  "garlic",
+                  "jam",
+                  "nuts"
+                ]
+              },
+              {
+                "prompt": "What has Elif got?",
+                "correct": "money for dessert",
+                "options": [
+                  "money for dessert",
+                  "a bicycle",
+                  "a scarf"
+                ]
+              },
+              {
+                "prompt": "What dessert does she ask for?",
+                "correct": "ice cream",
+                "options": [
+                  "ice cream",
+                  "fruit",
+                  "cake"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "We are making bread. We have got some flour, water and salt. My brother slices tomatoes for the sauce. Mum boils water for the soup. We haven't got any beans, but we have got some fresh vegetables.",
+            "questions": [
+              {
+                "prompt": "What are they making?",
+                "correct": "bread",
+                "options": [
+                  "bread",
+                  "jam",
+                  "ice cream"
+                ]
+              },
+              {
+                "prompt": "What does the brother slice?",
+                "correct": "tomatoes",
+                "options": [
+                  "tomatoes",
+                  "bread",
+                  "apples"
+                ]
+              },
+              {
+                "prompt": "Who boils water?",
+                "correct": "Mum",
+                "options": [
+                  "Mum",
+                  "Dad",
+                  "the brother"
+                ]
+              },
+              {
+                "prompt": "What haven't they got?",
+                "correct": "beans",
+                "options": [
+                  "beans",
+                  "flour",
+                  "water"
+                ]
+              },
+              {
+                "prompt": "What fresh food have they got?",
+                "correct": "vegetables",
+                "options": [
+                  "vegetables",
+                  "fish",
+                  "beef"
+                ]
+              }
+            ]
+          }
+        ],
+        "collocation_pairs": [
+          {
+            "en": "book a table",
+            "tr": "masa ayırtmak"
+          },
+          {
+            "en": "pay in cash",
+            "tr": "nakit ödemek"
+          },
+          {
+            "en": "slice the bread",
+            "tr": "ekmeği dilimlemek"
+          },
+          {
+            "en": "boil the water",
+            "tr": "suyu kaynatmak"
+          },
+          {
+            "en": "mash the potatoes",
+            "tr": "patatesleri ezmek"
+          },
+          {
+            "en": "serve a meal",
+            "tr": "yemek servis etmek"
+          },
+          {
+            "en": "order a starter",
+            "tr": "başlangıç sipariş etmek"
+          },
+          {
+            "en": "add some garlic",
+            "tr": "biraz sarımsak eklemek"
+          },
+          {
+            "en": "recommend a dessert",
+            "tr": "tatlı önermek"
+          },
+          {
+            "en": "leave a tip",
+            "tr": "bahşiş bırakmak"
+          }
+        ],
+        "world": {
+          "icon": "🍲",
+          "palette": "#f5b58d"
+        }
       }
     },
     {
@@ -1258,13 +2231,175 @@
         "collocations": [
           "climb a tree",
           "hunt for food",
-          "live in a forest"
+          "live in a forest",
+          "swim in the ocean",
+          "protect wild animals",
+          "spread its wings",
+          "survive in nature",
+          "have a long tail",
+          "fly high",
+          "find a habitat"
         ],
         "sentences": [
           "An eagle can fly high above the valley.",
-          "A giraffe is taller than a zebra."
+          "A giraffe is taller than a zebra.",
+          "A penguin can swim.",
+          "A whale is bigger than a seal.",
+          "Where do gorillas live?",
+          "We must protect wild animals.",
+          "An eagle has two wings.",
+          "A leopard can climb trees.",
+          "The blue whale is the largest animal.",
+          "A crocodile is a reptile."
         ],
-        "readings": []
+        "readings": [
+          {
+            "text": "Giraffes live in the savanna. They have long necks and can eat leaves from tall trees. Leopards can climb trees. Penguins cannot fly, but they can swim very well. We must protect these animals.",
+            "questions": [
+              {
+                "prompt": "Where do giraffes live?",
+                "correct": "the savanna",
+                "options": [
+                  "the savanna",
+                  "the ocean",
+                  "the city"
+                ]
+              },
+              {
+                "prompt": "What do giraffes eat?",
+                "correct": "leaves",
+                "options": [
+                  "leaves",
+                  "fish",
+                  "bread"
+                ]
+              },
+              {
+                "prompt": "Which animal can climb trees?",
+                "correct": "leopard",
+                "options": [
+                  "leopard",
+                  "penguin",
+                  "whale"
+                ]
+              },
+              {
+                "prompt": "What can penguins do well?",
+                "correct": "swim",
+                "options": [
+                  "swim",
+                  "fly",
+                  "climb trees"
+                ]
+              },
+              {
+                "prompt": "What must we do?",
+                "correct": "protect animals",
+                "options": [
+                  "protect animals",
+                  "catch all animals",
+                  "destroy forests"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "A whale is a huge mammal. It lives in the ocean. A seal is smaller than a whale. An eagle lives on land and can fly high. A crocodile has a long tail and can swim. Each animal needs a safe habitat.",
+            "questions": [
+              {
+                "prompt": "What kind of animal is a whale?",
+                "correct": "mammal",
+                "options": [
+                  "mammal",
+                  "insect",
+                  "reptile"
+                ]
+              },
+              {
+                "prompt": "Where does it live?",
+                "correct": "the ocean",
+                "options": [
+                  "the ocean",
+                  "the desert",
+                  "the jungle"
+                ]
+              },
+              {
+                "prompt": "Which is smaller?",
+                "correct": "the seal",
+                "options": [
+                  "the seal",
+                  "the whale",
+                  "the ocean"
+                ]
+              },
+              {
+                "prompt": "Which animal can fly high?",
+                "correct": "eagle",
+                "options": [
+                  "eagle",
+                  "crocodile",
+                  "seal"
+                ]
+              },
+              {
+                "prompt": "What has a crocodile got?",
+                "correct": "a long tail",
+                "options": [
+                  "a long tail",
+                  "wings",
+                  "a long neck"
+                ]
+              }
+            ]
+          }
+        ],
+        "collocation_pairs": [
+          {
+            "en": "climb a tree",
+            "tr": "ağaca tırmanmak"
+          },
+          {
+            "en": "hunt for food",
+            "tr": "yiyecek için avlanmak"
+          },
+          {
+            "en": "live in a forest",
+            "tr": "ormanda yaşamak"
+          },
+          {
+            "en": "swim in the ocean",
+            "tr": "okyanusta yüzmek"
+          },
+          {
+            "en": "protect wild animals",
+            "tr": "yabani hayvanları korumak"
+          },
+          {
+            "en": "spread its wings",
+            "tr": "kanatlarını açmak"
+          },
+          {
+            "en": "survive in nature",
+            "tr": "doğada hayatta kalmak"
+          },
+          {
+            "en": "have a long tail",
+            "tr": "uzun kuyruğu olmak"
+          },
+          {
+            "en": "fly high",
+            "tr": "yüksekte uçmak"
+          },
+          {
+            "en": "find a habitat",
+            "tr": "yaşam alanı bulmak"
+          }
+        ],
+        "world": {
+          "icon": "🦒",
+          "palette": "#9ccf9e"
+        }
       }
     },
     {
@@ -1430,13 +2565,175 @@
         "collocations": [
           "pack a bag",
           "visit a museum",
-          "book a holiday"
+          "book a holiday",
+          "explore a canyon",
+          "build a sandcastle",
+          "collect seashells",
+          "go sightseeing",
+          "visit an island",
+          "travel across a continent",
+          "plan a journey"
         ],
         "sentences": [
           "We are going to visit an island this summer.",
-          "I am going to explore the canyon."
+          "I am going to explore the canyon.",
+          "We are going to pack our bags.",
+          "She is going to visit a museum.",
+          "They are going to explore a valley.",
+          "I am going to build a sandcastle.",
+          "Are you going to visit the coast?",
+          "He isn't going to travel alone.",
+          "We are going to collect seashells.",
+          "What are you going to do tomorrow?"
         ],
-        "readings": []
+        "readings": [
+          {
+            "text": "Next summer, our family is going to visit an island. We are going to swim near the coast and collect seashells. My brother is going to build a sandcastle. Mum is going to visit a historical museum. We are going to pack our bags on Friday.",
+            "questions": [
+              {
+                "prompt": "When is the holiday?",
+                "correct": "next summer",
+                "options": [
+                  "next summer",
+                  "next winter",
+                  "today"
+                ]
+              },
+              {
+                "prompt": "Where are they going?",
+                "correct": "an island",
+                "options": [
+                  "an island",
+                  "a school",
+                  "a factory"
+                ]
+              },
+              {
+                "prompt": "What is the brother going to build?",
+                "correct": "a sandcastle",
+                "options": [
+                  "a sandcastle",
+                  "a house",
+                  "a boat"
+                ]
+              },
+              {
+                "prompt": "Where is Mum going to go?",
+                "correct": "a museum",
+                "options": [
+                  "a museum",
+                  "a gym",
+                  "a lab"
+                ]
+              },
+              {
+                "prompt": "When are they going to pack?",
+                "correct": "Friday",
+                "options": [
+                  "Friday",
+                  "Tuesday",
+                  "Sunday"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Arda is going to travel with his parents. They are going to explore a canyon and take photos of a lake. On the last day, they are going to visit an amusement park. Arda is going to buy a small souvenir.",
+            "questions": [
+              {
+                "prompt": "Who is Arda going to travel with?",
+                "correct": "his parents",
+                "options": [
+                  "his parents",
+                  "his coach",
+                  "his classmates"
+                ]
+              },
+              {
+                "prompt": "What are they going to explore?",
+                "correct": "a canyon",
+                "options": [
+                  "a canyon",
+                  "a castle",
+                  "a library"
+                ]
+              },
+              {
+                "prompt": "What are they going to photograph?",
+                "correct": "a lake",
+                "options": [
+                  "a lake",
+                  "a classroom",
+                  "a shop"
+                ]
+              },
+              {
+                "prompt": "Where are they going on the last day?",
+                "correct": "an amusement park",
+                "options": [
+                  "an amusement park",
+                  "a hospital",
+                  "a restaurant"
+                ]
+              },
+              {
+                "prompt": "What is Arda going to buy?",
+                "correct": "a souvenir",
+                "options": [
+                  "a souvenir",
+                  "a bicycle",
+                  "a tent"
+                ]
+              }
+            ]
+          }
+        ],
+        "collocation_pairs": [
+          {
+            "en": "pack a bag",
+            "tr": "çanta hazırlamak"
+          },
+          {
+            "en": "visit a museum",
+            "tr": "müze ziyaret etmek"
+          },
+          {
+            "en": "book a holiday",
+            "tr": "tatil rezervasyonu yapmak"
+          },
+          {
+            "en": "explore a canyon",
+            "tr": "kanyonu keşfetmek"
+          },
+          {
+            "en": "build a sandcastle",
+            "tr": "kumdan kale yapmak"
+          },
+          {
+            "en": "collect seashells",
+            "tr": "deniz kabuğu toplamak"
+          },
+          {
+            "en": "go sightseeing",
+            "tr": "turistik geziye çıkmak"
+          },
+          {
+            "en": "visit an island",
+            "tr": "adayı ziyaret etmek"
+          },
+          {
+            "en": "travel across a continent",
+            "tr": "kıta boyunca seyahat etmek"
+          },
+          {
+            "en": "plan a journey",
+            "tr": "yolculuk planlamak"
+          }
+        ],
+        "world": {
+          "icon": "🏝️",
+          "palette": "#b7b1e9"
+        }
       }
     },
     {
